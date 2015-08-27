@@ -1,6 +1,6 @@
 First of all:
 
-- I get fatal errors trying to render the latex file locally... to save searching through all the errors, are folder locations relative? And are all the source files in this repository?
+- Who the fuck is TJ Welch?
 
 Things to check
 
